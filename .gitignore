@@ -1,0 +1,14 @@
+# Game art (icons, fonts, map pictures) comes from your own copy of the game: never publish it.
+ui/
+icons/
+maps/
+*.png
+*.jpg
+*.ttf
+# Build output goes into releases, not the repo.
+*.dll
+obj/
+*.obj
+*.exe
+*.lib
+*.exp
